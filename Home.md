@@ -8,7 +8,7 @@ Adds basic Sass scaffolding to your project. Use this scaffolding along with a s
 
 ## How to use
 #### Installation 
-Library can either be directly downloaded from [Nuget.org](https://www.nuget.org/packages/Horoscope/), OR installed via the [NuGet Package Manager UI](https://docs.microsoft.com/en-us/nuget/tools/package-manager-ui#finding-and-installing-a-package) or via the [Package Manager Console](https://docs.microsoft.com/en-us/nuget/tools/package-manager-console) if you're using Visual Studio.
+Library can either be directly downloaded from [Nuget.org](https://www.nuget.org/packages/Clymate.Scaffolding.Sass/), OR installed via the [NuGet Package Manager UI](https://docs.microsoft.com/en-us/nuget/tools/package-manager-ui#finding-and-installing-a-package) or via the [Package Manager Console](https://docs.microsoft.com/en-us/nuget/tools/package-manager-console) if you're using Visual Studio.
 
 Command to install Clymate.Scaffolding.Sass NuGet via the Package Manager Console UI in Visual Studio shown below.
 ```PowerShell
